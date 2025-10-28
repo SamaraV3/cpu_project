@@ -1,0 +1,8 @@
+
+//Pledge: I pledge my honor that  I have abided by the Stevens Honor System - Samara Vassell, Danica Lacuesta
+
+ADD X0, X1, X2 //x0 = x1+X2
+SUB X3, X1, X2 //x3 = x1-X2
+ADD X2, X0, X3 //x2 = x0+x3
+STR X2, [X0, 0] //store x2 into memory
+LDR X3, [X0, 0] //load whatever is in memory at X0 offset 0 into X3
